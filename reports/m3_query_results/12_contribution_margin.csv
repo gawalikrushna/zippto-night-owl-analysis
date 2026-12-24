@@ -1,0 +1,3 @@
+time_segment,delivered_orders,cancelled_orders,contribution_margin,contribution_margin_pct,missing_rider_lookup_orders
+night,29121,1246,1418218.4496,42.8324586555295,0
+non_night,285447,7351,27779701.0752,69.94817188208076,0

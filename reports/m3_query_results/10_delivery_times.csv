@@ -1,0 +1,3 @@
+time_segment,delivered_orders_with_missing_and_observed,observed_delivered_minutes,missing_delivered_minutes,average_delivered_minutes,minimum_delivered_minutes,maximum_delivered_minutes
+night,29121,29121,0,12.513512585419457,4.0,27.0
+non_night,285447,285447,0,9.120428661012378,4.0,25.0

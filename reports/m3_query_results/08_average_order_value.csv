@@ -1,0 +1,3 @@
+time_segment,delivered_orders,delivered_gmv,gmv_missing_delivered,average_order_value
+night,29121,13833979.18,0,475.0516527591772
+non_night,285447,164423309.65,0,576.0204509068234

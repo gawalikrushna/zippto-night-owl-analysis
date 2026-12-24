@@ -1,0 +1,3 @@
+time_segment,customer_orders,delivered_orders,cancelled_orders,total_gmv,total_discounts,delivery_fees,net_revenue,gmv_missing_delivered,discount_missing_delivered,delivery_fee_missing_delivered
+night,30367,29121,1246,13833979.18,316213.5,337175.0,3311083.4496,0,0,0
+non_night,292798,285447,7351,164423309.65,3364277.49,4281705.0,39714692.0752,0,0,0
