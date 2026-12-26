@@ -1,0 +1,8 @@
+check,control_count,treatment_count,expected_control_count,expected_treatment_count,statistic,p_value,status
+sample_ratio_mismatch_chi_square,20902,21098,21000.0,21000.0,0.9146666666666666,0.33887923920748797,PASS
+sample_ratio_mismatch_binomial,20902,21098,21000.0,21000.0,,0.34134940464450997,PASS
+assignment_duplicates,20902,21098,,,0.0,,PASS
+missing_assignments,20902,21098,,,0.0,,PASS
+unknown_or_missing_assignment_group,20902,21098,,,0.0,,PASS
+post_period_orders_missing_assignment,20902,21098,,,0.0,,PASS
+post_period_assignment_contamination,20902,21098,,,0.0,,PASS

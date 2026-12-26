@@ -1,0 +1,7 @@
+item,value,limitation
+unresolved_requires_reconciliation_rows,5116.0,Excluded from primary M4 analysis; row-level sensitivity only.
+unresolved_requires_reconciliation_distinct_ids,2558.0,Excluded from primary M4 analysis; row-level sensitivity only.
+test_order_rows,911.0,Excluded from primary M4 analysis.
+eligible_refund_events,9924.0,Kept separate from customer-order conversion and frequency.
+night_store_cost,,Not allocated: missing launch-date/store-night calendar.
+refund_accounting_rule,,No confirmed revenue reversal or discount/fee refund rule.

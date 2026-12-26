@@ -1,0 +1,4 @@
+check,metric,control_value,treatment_value,absolute_difference,p_value,status
+city_distribution,city,"{""Bengaluru"": 7119, ""Gurugram"": 3798, ""Hyderabad"": 3731, ""Mumbai"": 6254}","{""Bengaluru"": 7255, ""Gurugram"": 3729, ""Hyderabad"": 3727, ""Mumbai"": 6387}",,0.4924894781041237,PASS
+signup_tenure,tenure_days_at_assignment,256.5688,253.6172,-2.9516,0.0088,WARN
+pre_period_non_night_baseline,pre_period_non_night_orders_per_user,3.4745,3.4711,-0.0034,0.9112,PASS
