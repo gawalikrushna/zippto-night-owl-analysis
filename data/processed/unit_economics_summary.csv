@@ -1,0 +1,2 @@
+scope,total_orders,delivered_orders,cancelled_orders,refund_events,unknown_time_classification_orders,total_gmv,total_discounts,delivery_fees,net_revenue,rider_costs,packaging_costs,other_operating_costs,total_variable_costs,contribution_margin,contribution_margin_percentage,average_order_value,average_contribution_margin_per_order
+all_eligible,323165,314568,8597,9924,0,178257288.83,3680490.9899999998,4618880.0,43025775.5248,11625880.0,2201976.0,,13827856.0,29197919.524800003,67.86146017977146,566.673306979731,90.3498817161512

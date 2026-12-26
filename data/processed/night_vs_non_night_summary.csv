@@ -1,0 +1,4 @@
+scope,total_orders,delivered_orders,cancelled_orders,refund_events,unknown_time_classification_orders,total_gmv,total_discounts,delivery_fees,net_revenue,rider_costs,packaging_costs,other_operating_costs,total_variable_costs,contribution_margin,contribution_margin_percentage,average_order_value,average_contribution_margin_per_order
+night,30367,29121,1246,1336,0,13833979.18,316213.5,337175.0,3311083.4496,1689018.0,203847.0,,1892865.0,1418218.4496,42.8324586555295,475.0516527591772,46.702619606810025
+non_night,292798,285447,7351,8510,0,164423309.65,3364277.49,4281705.0,39714692.0752,9936862.0,1998129.0,,11934991.0,27779701.0752,69.94817188208076,576.0204509068234,94.87667632702409
+unknown_time,0,0,0,78,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,
